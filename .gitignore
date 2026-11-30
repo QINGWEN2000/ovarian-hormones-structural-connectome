@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+.Rhistory
+.RData
+data/
+output/
+*.xlsx
+*.nii
+*.nii.gz
+*.tck
